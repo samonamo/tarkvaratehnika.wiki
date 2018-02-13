@@ -1,13 +1,6 @@
 1. Iteratsioon 
 * Uurida olemas olevaid disainilahendusi ning tutvuda töövahenditega.
-* Esialgse prototüübi loomine.
-* Lehel on olemas tagid:
-* * Firmast
-* * Teenused 
-* * Meeskond
-* * Broneering
-* * Kontakt
-* * Galerii
+* Esialgse veebikeskkonna loomine.
 * Lehel on võimalik kasutajaks registieerida.
 * Andmed salvestatakse andmebaasi.
 		
