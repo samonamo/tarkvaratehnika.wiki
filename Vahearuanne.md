@@ -17,7 +17,8 @@ Artjom:
 Karl:
 * seadis üles giti
 * seadis üles Aurelia projekti
-* arendas algset Aurelia projekti nii, et on võimalik saata kasutaja registreerimisel POST päringuid Spring Boot appi
+* arendas algset Aurelia projekti nii, et on võimalik saata kasutaja registreerimisel POST päringuid Spring Boot appi(võimalik näha kõiki kasutajaid)
+* Aurelias sisse logimisvõimalus, kus saadetakse serverile POST request.
 
 # User story(1.interatsioon)
 * Külastaja saab piiratud veebikeskkonda sirvida, et saada eelnevat infot firma kohta(teenused, hinnakiri, kontakt).
