@@ -8,4 +8,4 @@ Küsitlusest selgus:
 * * 11% leiavad, et märkmiku kasutamine on mugavam.
 * * 68% leiavad, et online broneeringutega ei saa aega maksimaalselt ära kasutada.
 
-Peamiseks probleemiks online broneeringute puhul on fikseeritud aeg teenuse osutamiseks, kuid reaalselt kulub iga kliendi peale erinevalt aega. Selle probleemi lahendades oleks juuksurisalongide poolt suurem huvi antud toote vastu.
+Peamiseks probleemiks online broneeringute puhul on fikseeritud aeg teenuse osutamiseks, kuid reaalselt kulub iga kliendi peale erinevalt aega. Selle probleemi lahendades oleks juuksurisalongide poolt suurem huvi antud toote vastu. Teiseks probleemiks on see, et kuna osad kliendid ei soovi kasutada online broneeringuid, siis juuksurid peaks telefoniteel esitatud broneeringud arvutisse ise sisse kandma, mis on nende arvates ajakulukas.
